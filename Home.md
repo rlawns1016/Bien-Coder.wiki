@@ -1,6 +1,6 @@
 **회의록**
 
-[ _Monday_ ]
+[ _2022.02.14 Monday_ ]
 
 1. TDD 개발을 기반으로 기능 구현 이후 Clean code, Refactoring 등을 수행하기로 결정.
 
